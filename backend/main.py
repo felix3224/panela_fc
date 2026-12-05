@@ -9,7 +9,12 @@ app = FastAPI(title="Panela FC Hub API", version="1.0.0")
 # Libera o acesso do Frontend (Vite local e Vercel em produção)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Na produção, você pode restringir para a URL da Vercel
+    allow_origins=[
+        "https://SEU-SITE.vercel.app",
+        "https://panelafc.me",
+        "https://www.panelafc.me",
+        "http://localhost:5173",
+    ],  # Na produção, você pode restringir para a URL da Vercel
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
