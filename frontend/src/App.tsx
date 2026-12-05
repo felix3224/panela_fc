@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from "react";
 import {
-  Trophy, Users, Shield, Target, Footprints, Star, Lock, Unlock,
+  Trophy, Users, Shield, Target, Lock, Unlock,
   Plus, Edit3, X, Check, Copy, Moon, Sun, AlertTriangle, Loader2, LogOut
 } from "lucide-react";
 
