@@ -10,7 +10,7 @@ app = FastAPI(title="Panela FC Hub API", version="1.0.0")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://SEU-SITE.vercel.app",
+        "https://panela-fc-ten.vercel.app",
         "https://panelafc.me",
         "https://www.panelafc.me",
         "http://localhost:5173",
