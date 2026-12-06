@@ -347,7 +347,7 @@ export default function App() {
               PFC
             </div>
             <div>
-              <h1 className="font-extrabold text-lg tracking-tight leading-none">PANELA FC HUB</h1>
+              <h1 className="font-extrabold text-lg tracking-tight leading-none">PANELA FC</h1>
               <p className="text-xs text-[#A8B2C1] mt-0.5">Central Tática & Estatísticas</p>
             </div>
           </div>
@@ -411,7 +411,7 @@ export default function App() {
                     <p className="text-2xl font-black text-emerald-400 mt-0.5">{summary.wins}</p>
                   </div>
                   <div className={`p-3 rounded-xl border text-center ${cardBg}`}>
-                    <p className={`text-[11px] uppercase font-semibold ${mutedText}`}>Gols Pró</p>
+                    <p className={`text-[11px] uppercase font-semibold ${mutedText}`}>Gols</p>
                     <p className="text-2xl font-black text-sky-400 mt-0.5">{summary.gf}</p>
                   </div>
                   <div className={`p-3 rounded-xl border text-center ${cardBg}`}>
